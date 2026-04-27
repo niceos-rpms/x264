@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:x264:x264:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "nasm >= 2.16.03"
+    ],
+    "Requires": [
+      "x264(x86-64) = 20250815-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/x264@20250815-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "515e5b6b8593428210894df3c261d20f3a050452fbda2f649e281f0e39635f0a",
+  "metadata_format": 2,
+  "package_dir": "x264",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/x264.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "x264-20250815.tar.xz",
+        "gost12": "8ba99c51f640a7398b36e6a93cf8a38c3ed15af3193a8ddbb9869b895ba1c098",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "x264-20250815.tar.xz",
+        "remote_url": "https://anduin.linuxfromscratch.org/BLFS/x264/x264-20250815.tar.xz",
+        "sha256": "eb9c8febcf4889d01a4fd97f67a9bec74981a67c89d04e492b74e81edd720031",
+        "size": 746072,
+        "token": "https://anduin.linuxfromscratch.org/BLFS/x264/x264-20250815.tar.xz",
+        "wanted": "x264-20250815.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "20250815-1",
+    "gost12": "7adcd9c0a0d39d17fc7e3352f60f1135dd25365224cbd98608dd70643c7d944f",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "x264",
+    "preprocessed_sha256": "6447921980b5c3275720916555466e7a008ed57b8b23baa13b2702f8e20cf3c7",
+    "release": "1",
+    "sha256": "3ffdf8fac4f2a058d26f28b5568309e4a8691390c26640ef6d1165f73beb57ec",
+    "summary": "x264 video codec implementing the H.264 standard",
+    "url": "https://www.videolan.org/developers/x264.html",
+    "version": "20250815"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "anduin.linuxfromscratch.org",
+      "www.videolan.org"
+    ]
+  }
+}
